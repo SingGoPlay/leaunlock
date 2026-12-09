@@ -1,0 +1,22 @@
+# 构建产物
+module/build/
+module/.gradle/
+module/build/classes/
+module/build/out/
+*.apk
+*.idsig
+
+# 签名私钥（绝不入库）
+*.jks
+*.keystore
+*.p12
+
+# 逆向输入 & 用户原始包（厂商二进制，版权归原厂商，需自行从设备提取）
+reverse/
+archive/
+scratch/
+
+# IDE / 系统
+.DS_Store
+Thumbs.db
+.idea/
