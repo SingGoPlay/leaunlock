@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="xposed_scope">
+        <item>com.android.bluetooth</item>
+        <!-- UI 助手：在设置页进程里补出 LE Audio 开关（需要你在 LSPosed 里也勾上） -->
+        <item>com.android.settings</item>
+        <item>com.oplus.wirelesssettings</item>
+    </string-array>
+</resources>

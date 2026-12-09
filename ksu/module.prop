@@ -1,0 +1,6 @@
+id=leaunlock
+name=LeaUnlock · LE Audio(LC3) 解锁（实验）
+version=v0.68-exp
+versionCode=58
+author=moyi
+description=v0.68：并组(groupAddNode)+整组重激活，试图让分离式真无线耳机按 2 台协商 CIS。单耳/单条目双模耳机（QCC3095/BX1）已验证可用；REDMI Buds 6 Pro 双耳 CIS 仍未跑通。含 7 个 native hook。
